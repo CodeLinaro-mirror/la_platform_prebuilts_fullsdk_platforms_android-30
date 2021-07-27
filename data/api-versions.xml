@@ -11805,7 +11805,7 @@
 		<field name="FEATURE_COMPANION_DEVICE_SETUP" since="26"/>
 		<field name="FEATURE_CONNECTION_SERVICE" since="21"/>
 		<field name="FEATURE_CONSUMER_IR" since="19"/>
-		<field name="FEATURE_CONTROLS" since="31"/>
+		<field name="FEATURE_CONTROLS" since="30"/>
 		<field name="FEATURE_DEVICE_ADMIN" since="19"/>
 		<field name="FEATURE_EMBEDDED" since="26"/>
 		<field name="FEATURE_ETHERNET" since="24"/>
@@ -58322,9 +58322,9 @@
 		<method name="setAllowFileAccess(Z)V" since="3"/>
 		<method name="setAllowFileAccessFromFileURLs(Z)V" since="16" deprecated="30"/>
 		<method name="setAllowUniversalAccessFromFileURLs(Z)V" since="16" deprecated="30"/>
-		<method name="setAppCacheEnabled(Z)V" since="7" deprecated="31"/>
+		<method name="setAppCacheEnabled(Z)V" since="7" deprecated="30"/>
 		<method name="setAppCacheMaxSize(J)V" since="7" deprecated="18"/>
-		<method name="setAppCachePath(Ljava/lang/String;)V" since="7" deprecated="31"/>
+		<method name="setAppCachePath(Ljava/lang/String;)V" since="7" deprecated="30"/>
 		<method name="setBlockNetworkImage(Z)V"/>
 		<method name="setBlockNetworkLoads(Z)V" since="8"/>
 		<method name="setBuiltInZoomControls(Z)V" since="3"/>
